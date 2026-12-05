@@ -417,6 +417,46 @@ main:after{bottom:12px}
  .content{padding:18px 15px 21px}
 }
 
+
+/* Requested title + restore the existing Supabase-authenticated editor control */
+.hero:before{
+  content:"about gyoza";
+  font-family:"Monsieur La Doulaise",cursive;
+  font-size:clamp(66px, 13.2vw, 116px);
+  line-height:1.08;
+  white-space:nowrap;
+  letter-spacing:0;
+  color:#d58eae;
+  text-shadow:1px 1px 0 #fff,2px 2px 0 #826d80,-.7px -.7px 0 #826d80;
+  transform:rotate(-1.5deg);
+}
+.hero:after{
+  content:"✧  PERSONAL ARCHIVE  ✧";
+  display:block;
+  margin-top:7px;
+  font-family:"Bodoni Moda",serif;
+  font-size:12px;
+  letter-spacing:.34em;
+  color:#78677d;
+}
+#editLink{
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  min-width:76px;
+  min-height:36px;
+  color:#765a70;
+  border:1px solid #c9a9bb;
+  background:#fffafd;
+  padding:7px 12px;
+  font-family:"DM Sans","Noto Sans KR",sans-serif;
+  font-size:11px;
+  letter-spacing:.12em;
+  text-decoration:none;
+}
+#editLink:disabled{opacity:.45;cursor:wait}
+#editLink:not(:disabled):hover{background:#f4dce7}
+
 </style><main class="initial-loading"><div class="top"><button class="plain" id="editLink" disabled>EDIT ↗</button></div><section id="public"><div class="hero" role="img" aria-label="about gyoza"><svg viewBox="0 0 320 118" width="100%" aria-hidden="true" fill="currentColor"><g  transform="translate(0.0000 48.0000) scale(1.000000 1) translate(-1.4648 0)"><path transform="translate(0.0000 0) scale(0.0292969 -0.0292969)" d="M410 -19C545 -19 644 22 714 148H718V0H1108V706C1108 946 934 1080 608 1080C284 1080 111 946 94 706H460C467 768 513 802 592 802C665 802 712 772 712 726V722C712 664 642 642 456 630C228 615 50 528 50 292C50 82 198 -19 410 -19ZM540 230C472 230 424 262 424 316C424 370 474 406 556 420C630 433 676 444 716 458V374C716 280 626 230 540 230Z"/><path transform="translate(30.9805 0) scale(0.0292969 -0.0292969)" d="M778 -24C1055 -24 1234 194 1234 530C1234 853 1047 1080 782 1080C645 1080 554 1029 487 918H486V1490H86V0H482V164H483C531 40 638 -24 778 -24ZM659 290C550 290 472 384 472 530C472 675 550 768 659 768C768 768 830 675 830 530C830 384 768 290 659 290Z"/><path transform="translate(64.4805 0) scale(0.0292969 -0.0292969)" d="M622 -24C966 -24 1198 190 1198 528C1198 865 966 1080 622 1080C279 1080 46 865 46 528C46 189 279 -24 622 -24ZM622 288C527 288 450 369 450 528C450 687 527 768 622 768C717 768 794 687 794 528C794 369 717 288 622 288Z"/><path transform="translate(96.9258 0) scale(0.0292969 -0.0292969)" d="M442 -24C608 -24 715 55 785 176V0H1180V1056H780V496C780 374 727 314 633 314C539 314 486 374 486 480V1056H86V390C86 136 207 -24 442 -24Z"/><path transform="translate(130.0156 0) scale(0.0292969 -0.0292969)" d="M816 1056H598V1344H198V1056H20V752H198V316C198 96 319 0 596 0H816V304H690C617 304 598 323 598 386V752H816Z"/></g><g  transform="translate(320.0000 100.0000) scale(1.000000 1) translate(-159.4297 0)"><path transform="translate(0.0000 0) scale(0.0292969 -0.0292969)" d="M632 -432C989 -432 1194 -278 1194 76V1056H796V914H795C732 1019 635 1080 498 1080C233 1080 46 853 46 542C46 237 225 16 502 16C640 16 747 70 796 195H797V32C797 -96 743 -158 632 -158C545 -158 490 -123 476 -72H98C131 -274 280 -432 632 -432ZM621 322C512 322 450 411 450 550C450 688 512 776 621 776C730 776 808 688 808 550C808 411 730 322 621 322Z"/><path transform="translate(33.5000 0) scale(0.0292969 -0.0292969)" d="M127 -418H399C589 -418 689 -340 766 -134L1212 1056H800L662 608C641 540 621 470 603 401C584 470 565 539 545 608L412 1056H-4L401 0L396 -16C373 -90 361 -114 287 -114H127Z"/><path transform="translate(64.8906 0) scale(0.0292969 -0.0292969)" d="M622 -24C966 -24 1198 190 1198 528C1198 865 966 1080 622 1080C279 1080 46 865 46 528C46 189 279 -24 622 -24ZM622 288C527 288 450 369 450 528C450 687 527 768 622 768C717 768 794 687 794 528C794 369 717 288 622 288Z"/><path transform="translate(97.3359 0) scale(0.0292969 -0.0292969)" d="M98 0H1050V302H576V304L1040 784V1056H98V752H575V750L98 256Z"/><path transform="translate(126.9688 0) scale(0.0292969 -0.0292969)" d="M410 -19C545 -19 644 22 714 148H718V0H1108V706C1108 946 934 1080 608 1080C284 1080 111 946 94 706H460C467 768 513 802 592 802C665 802 712 772 712 726V722C712 664 642 642 456 630C228 615 50 528 50 292C50 82 198 -19 410 -19ZM540 230C472 230 424 262 424 316C424 370 474 406 556 420C630 433 676 444 716 458V374C716 280 626 230 540 230Z"/></g></svg></div><div id="startupStatus" role="status" hidden><span id="startupMessage"></span><button type="button" id="startupRetry" hidden>다시 불러오기</button></div><div id="identity" class="identity"></div><div id="tiles" class="tiles"></div><div id="links"></div><div id="gallery" class="gallery"></div></section><dialog id="chartZoom" style="padding:12px;max-width:95vw;max-height:95vh;border:1px solid #111"><button type="button" class="secondary" id="closeZoom" style="display:block;margin:0 0 8px auto">닫기 ×</button><img id="zoomImage" alt="확대 이미지" style="display:block;max-width:85vw;max-height:80vh;width:auto;height:auto;object-fit:contain;margin:auto"></dialog><section id="admin" class="admin" hidden><h2>EDIT.</h2><div id="login"><form id="loginForm"><label for="email">이메일</label><input id="email" type="email" autocomplete="username" required><label for="password">비밀번호</label><input id="password" type="password" autocomplete="current-password" required><div class="bar"><button class="action">로그인</button></div></form></div><div id="editor" hidden><div class="bar"><button class="secondary" id="logout">로그아웃</button><button class="secondary" id="preview">미리보기</button><button class="action" id="save">SAVE & PUBLISH</button></div><div id="fields"></div></div><div id="status" class="status" role="status"></div></section><div class="foot"><span>© gyoza</span></div></main><script>
 const SUPABASE_URL='https://vnnptbiocrntmgpblflx.supabase.co', KEY='sb_publishable_B18BUROxGaHioTWUPdFDzA_DS2Jv0vb', OWNER='f2309f85-1a09-48b3-ae5a-9e15f3030aba';
 const $=id=>document.getElementById(id);let db=null;const names=['ONE PIECE',"JOJO'S BIZARRE ADVENTURE",'BLEACH','ETC.'];const blank=()=>({name:'',range:'',dream:'',fav:'',second:'',cp:'',avoid:'',note:''});const initial=()=>({nickname:'',bio:'',image:'',genres:[blank(),blank(),blank()],etc:[],watchedAnime:'',threeD:{fav:'',avoid:''},notice:'',emphasis:'',links:[],images:[],jsgzTitle:'',jsgzSince:'',jsgzSinceColor:'mono',jsgzSinceFill:'on',jsgzSinceStyle:'planet',jsgzSinceCap:'round',jsgzSinceFont:'light',jsgz:[],charts:[]});let data=initial(), draft=initial(), loaded=false;

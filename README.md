@@ -1,13 +1,22 @@
-# COQUETTE 테스트 사이트
+# about gyoza — COQUETTE test site
 
-- `index.html`을 GitHub 저장소의 `coquette-test/` 폴더에 올리면 별도 주소(`/coquette-test/`)에서 확인할 수 있습니다.
-- 원본 `index.html`은 수정하지 않습니다.
-- 기존 사이트의 공개 프로필 데이터를 읽어 표시하는 테스트 사본입니다.
-- EDIT 버튼은 숨겨져 있고, 이 사본에서는 편집/게시를 하지 않습니다.
-- 실제 폰트는 Google Fonts에서 로드합니다. (Monsieur La Doulaise, Bodoni Moda, DM Sans, Noto Sans KR)
-- 폰트가 보이지 않으면 인터넷 연결 및 Google Fonts 접근 여부를 확인하세요.
+## Deploy
+Upload `index.html` directly to the ROOT of the `test` GitHub repository.
+GitHub Pages: Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
 
-## GitHub Pages 배포
-1. 저장소에 `coquette-test` 폴더를 만듭니다.
-2. 이 폴더 안의 `index.html`을 업로드합니다.
-3. GitHub Pages가 배포된 뒤 `https://<사용자명>.github.io/<저장소명>/coquette-test/`로 접속합니다.
+## Supabase editor
+This build retains the Supabase project URL and publishable key already present in the supplied V60 site code, plus its existing email/password authentication and `profile` table editor.
+The visible `EDIT ↗` button is restored. The editor only accepts the configured owner account UUID in the existing code.
+
+The existing Supabase setup is expected to contain:
+- `profile` table
+- row with `id = 1` and a `content` JSON/JSONB column
+- public read access for the site's profile data
+- authenticated owner-only update permission for that row
+- an Auth user whose UUID matches the existing `OWNER` value in `index.html`
+
+Do not put a Supabase `service_role` key in browser code. The existing publishable key is intended for public client use; database permissions must be enforced with RLS policies.
+
+## Fonts
+The hero uses the actual Google Font `Monsieur La Doulaise`. Supporting fonts: Bodoni Moda, DM Sans, Noto Sans KR.
+An internet connection is required to load Google Fonts and the Supabase JS client.
